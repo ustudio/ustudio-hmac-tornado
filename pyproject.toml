@@ -17,7 +17,7 @@ dev = [
 ]
 
 [tool.poetry]
-requires-poetry = ">=2.4.1"
+requires-poetry = ">=2.5.1"
 packages = [{include = "hmacauth"}]
 
 [build-system]
