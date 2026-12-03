@@ -5,7 +5,7 @@ description = "Simple HMAC Client/Server authentication for Tornado"
 authors = [{name = "uStudio Developers", email = "dev@ustudio.com"}]
 license = "MIT"
 readme = "README.md"
-requires-python = ">=3.10"
+requires-python = ">=3.11"
 dependencies = [
     "tornado (>=6.5.8)"
 ]
